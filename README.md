@@ -32,3 +32,23 @@ Archival assets retain their respective copyrights, watermarks, credits, and lic
 ## Snapshot
 
 Imported from saved Site source commit `360920b3b3d61673741961d0def77e4294ced94c`. The narrative reflects the October 2026 research edition; this import does not update its historical or legal research. Hosting-specific Site identity is omitted from this portable repository.
+
+## Motion and editorial design
+
+The December 2026 presentation pass adds an archival light-table treatment,
+a scroll-responsive WebGL sculpture of three documentary layers, and an official
+CBC moving-image reading list (1984 and 1985 reports). The sculpture is interpretive,
+not a reconstruction. Original images and watermarks remain intact.
+
+Motion uses native scrolling, transform/opacity transitions and progressive CSS
+scroll timelines. The shader draws only on visible scroll/resize changes, caps
+pixel density at 1.25, and falls back to a static composition when WebGL is absent.
+Quiet view and reduced-motion preferences disable motion. No video autoplays;
+footage opens on CBC's official channel.
+
+Design references:
+- Russell Samora, [Responsive scrollytelling best practices](https://pudding.cool/process/responsive-scrollytelling/), The Pudding (2017).
+- Chrome for Developers, [Scrollytelling](https://developer.chrome.com/docs/modern-web-guidance/guides/ui-behaviors/scrollytelling).
+
+The local `research/` folder contains working briefs and is intentionally ignored.
+These briefs inform questions and source discovery, not public evidentiary citations.
